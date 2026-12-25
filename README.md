@@ -1,6 +1,6 @@
 # kdoc on air 課後練習
 
-Podcast [kdoc on air](https://kdoc.thebenfzc.com/) 的範例程式。節目用聽的，這裡讓你讀程式碼、親手跑跑看。
+Podcast「kdoc on air」（[Apple Podcasts](https://podcasts.apple.com/tw/podcast/kdoc-on-air/id6846335026)、[YouTube](https://www.youtube.com/@kdoc-on-air)）的範例程式。節目用聽的，這裡讓你讀程式碼、親手跑跑看。
 
 - **只想看**：打開每一集的 `README.md`，裡面有程式說明和真實的執行結果，什麼都不用裝。
 - **想動手**：先照 [環境教學](docs/setup-wsl.md) 做一次，之後每一集只要幾分鐘。
