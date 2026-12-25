@@ -1,0 +1,27 @@
+C mp-acqrel
+
+(*
+ * P0 放貨、舉旗子；P1 看旗子、拿貨。
+ * 最後一行問：P1 看到旗子（r0=1），卻拿到舊貨（r1=0），可能嗎？
+ *
+ * release 配 acquire。
+ *)
+
+{}
+
+P0(int *msg, int *flag)
+{
+	WRITE_ONCE(*msg, 1);
+	smp_store_release(flag, 1);
+}
+
+P1(int *msg, int *flag)
+{
+	int r0;
+	int r1;
+
+	r0 = smp_load_acquire(flag);
+	r1 = READ_ONCE(*msg);
+}
+
+exists (1:r0=1 /\ 1:r1=0)

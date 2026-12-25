@@ -1,0 +1,28 @@
+C sb-acqrel
+
+(*
+ * 兩邊都先寫自己的變數，再讀對方的。
+ * 最後一行問：兩邊都讀到 0，可能嗎？
+ *
+ * 用 release 和 acquire。
+ *)
+
+{}
+
+P0(int *x, int *y)
+{
+	int r0;
+
+	smp_store_release(x, 1);
+	r0 = smp_load_acquire(y);
+}
+
+P1(int *x, int *y)
+{
+	int r0;
+
+	smp_store_release(y, 1);
+	r0 = smp_load_acquire(x);
+}
+
+exists (0:r0=0 /\ 1:r0=0)
