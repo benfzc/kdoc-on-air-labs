@@ -12,6 +12,7 @@ Podcast「kdoc on air」（[Apple Podcasts](https://podcasts.apple.com/tw/podcas
 | 集 | 練習 | 用到 |
 |---|---|---|
 | 1 | [while 迴圈為什麼卡死](s1-memory-barriers/ep01/) | 虛擬機、組合語言 |
+| 2 | [CPU 真的會重排，還有鎖了個寂寞](s1-memory-barriers/ep02/) | 虛擬機 |
 
 其他集整理好會陸續加上來。
 
